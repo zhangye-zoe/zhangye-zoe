@@ -1,22 +1,10 @@
-
-<div align="center">
+<!-- <div align="center">
   <h3>Ye Zhang (张野)</h3>
-  <div>
-    Postdoctoral Fellow · The Chinese University of Hong Kong
-  </div>
+  <p>Postdoctoral Fellow · The Chinese University of Hong Kong</p>
+</div> -->
 
-  <br>
-
-  <p align="center">
-    <img
-      src="./assets/image.png"
-      alt="A poetic journey from dawn to midnight"
-      width="90%"
-    /><br>
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Playfair+Display&amp;size=19&amp;duration=7500&amp;pause=2000&amp;color=6B8EAD&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=850&amp;height=36&amp;lines=May+no+sunset+pass+unlived%2C+and+no+twilight+fade+unnoticed."
-      alt="May no sunset pass unlived, and no twilight fade unnoticed."
-      width="60%"
-    />
-  </p>
-</div>
+<!-- Borderless research navigation. Keep the link row on one source line. -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/headings-dark.svg"><img src="./assets/research-nav/headings-light.svg" width="688" height="50" alt="Cellular Morphology | Pathological Intelligence | Omics Analysis | Knowledge Sharing"></picture><br>
+  <img src="./assets/research-nav/spacer.svg" width="16" height="20" alt=""><a href="https://github.com/zhangye-zoe/FCIS"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/FCIS-dark.svg"><img src="./assets/research-nav/FCIS-light.svg" width="36" height="20" alt="FCIS"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/dot-dark.svg"><img src="./assets/research-nav/dot-light.svg" width="8" height="20" alt=""></picture><a href="https://github.com/zhangye-zoe/SEINE"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/SEINE-dark.svg"><img src="./assets/research-nav/SEINE-light.svg" width="43" height="20" alt="SEINE"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/dot-dark.svg"><img src="./assets/research-nav/dot-light.svg" width="8" height="20" alt=""></picture><a href="https://github.com/zhangye-zoe/DAWN"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/DAWN-dark.svg"><img src="./assets/research-nav/DAWN-light.svg" width="45" height="20" alt="DAWN"></picture></a><img src="./assets/research-nav/spacer.svg" width="16" height="20" alt=""><img src="./assets/research-nav/spacer.svg" width="20" height="20" alt=""><a href="https://github.com/zhangye-zoe/PathMR"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/PathMR-dark.svg"><img src="./assets/research-nav/PathMR-light.svg" width="55" height="20" alt="PathMR"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/dot-dark.svg"><img src="./assets/research-nav/dot-light.svg" width="8" height="20" alt=""></picture><a href="https://github.com/zhangye-zoe/HistoTrace"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/HistoTrace-dark.svg"><img src="./assets/research-nav/HistoTrace-light.svg" width="69" height="20" alt="HistoTrace"></picture></a><img src="./assets/research-nav/spacer.svg" width="20" height="20" alt=""><img src="./assets/research-nav/spacer.svg" width="33" height="20" alt=""><a href="https://github.com/zhangye-zoe/ATLAS"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/ATLAS-dark.svg"><img src="./assets/research-nav/ATLAS-light.svg" width="45" height="20" alt="ATLAS"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/dot-dark.svg"><img src="./assets/research-nav/dot-light.svg" width="8" height="20" alt=""></picture><a href="https://github.com/zhangye-zoe/GLOAM"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/GLOAM-dark.svg"><img src="./assets/research-nav/GLOAM-light.svg" width="52" height="20" alt="GLOAM"></picture></a><img src="./assets/research-nav/spacer.svg" width="34" height="20" alt=""><img src="./assets/research-nav/spacer.svg" width="3" height="20" alt=""><a href="https://github.com/zhangye-zoe/Literature"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/Literature-dark.svg"><img src="./assets/research-nav/Literature-light.svg" width="59" height="20" alt="Literature"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/dot-dark.svg"><img src="./assets/research-nav/dot-light.svg" width="8" height="20" alt=""></picture><a href="https://github.com/zhangye-zoe/Nuclei-Segmentation-Literature"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/Nuclei-Segmentation-Literature-dark.svg"><img src="./assets/research-nav/Nuclei-Segmentation-Literature-light.svg" width="42" height="20" alt="Nuclei Segmentation Literature"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/dot-dark.svg"><img src="./assets/research-nav/dot-light.svg" width="8" height="20" alt=""></picture><a href="https://github.com/zhangye-zoe/Archive"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/research-nav/Archive-dark.svg"><img src="./assets/research-nav/Archive-light.svg" width="49" height="20" alt="Archive"></picture></a><img src="./assets/research-nav/spacer.svg" width="3" height="20" alt="">
+</p>
