@@ -15,7 +15,7 @@ GROUPS = [
     [('FCIS','FCIS'), ('SEINE','SEINE'), ('DAWN','DAWN')],
     [('PathMR','PathMR'), ('HistoTrace','HistoTrace')],
     [('ATLAS','ATLAS'), ('GLOAM','GLOAM')],
-    [('Literature','Literature'), ('Nuclei-Segmentation-Literature','Nuclei'), ('Archive','Archive')],
+    [('Literature','Literature'), ('Archive','Archive')],
 ]
 
 def dimensions(name):
@@ -30,8 +30,14 @@ def picture(name, alt):
 def spacer(width):
     return f'<img src="./assets/research-nav/spacer.svg" width="{width}" height="20" alt="">' if width else ''
 
+PROJECT_WEBSITES = {
+    'HistoTrace': 'https://zhangye-zoe.github.io/HistoTrace/explorer/',
+    'Literature': 'https://zhangye-zoe.com/Literature/',
+    'Archive': 'https://zhangye-zoe.com/Archive/',
+}
+
 def repo_url(repo):
-    return 'https://zhangye-zoe.com/Archive' if repo == 'Archive' else f'https://github.com/zhangye-zoe/{repo}'
+    return PROJECT_WEBSITES.get(repo, f'https://github.com/zhangye-zoe/{repo}')
 
 def generate(width):
     if width % 4 or not 688 <= width <= 800:
