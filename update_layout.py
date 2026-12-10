@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Regenerate the README navigation and local preview using one shared width.
-Usage: python3 update_layout.py 736
+Usage: python3 update_layout.py 800
 """
 from pathlib import Path
 import argparse
@@ -30,9 +30,12 @@ def picture(name, alt):
 def spacer(width):
     return f'<img src="./assets/research-nav/spacer.svg" width="{width}" height="20" alt="">' if width else ''
 
+def repo_url(repo):
+    return 'https://zhangye-zoe.com/Archive' if repo == 'Archive' else f'https://github.com/zhangye-zoe/{repo}'
+
 def generate(width):
     if width % 4 or not 688 <= width <= 800:
-        raise ValueError('Choose a multiple of 4 between 688 and 800 (recommended: 736).')
+        raise ValueError('Choose a multiple of 4 between 688 and 800 (recommended: 800).')
     col = width // 4
     for theme in ('light','dark'):
         p = NAV / f'headings-{theme}.svg'
@@ -51,15 +54,15 @@ def generate(width):
         used=sum(dimensions(repo)[0] for repo,_ in group)+dimensions('dot')[0]*(len(group)-1)
         left=(col-used)//2; right=col-used-left
         assert left>=0 and right>=0
-        links=picture('dot','').join(f'<a href="https://github.com/zhangye-zoe/{repo}">{picture(repo,label)}</a>' for repo,label in group)
+        links=picture('dot','').join(f'<a href="{repo_url(repo)}">{picture(repo,label)}</a>' for repo,label in group)
         rows.append(spacer(left)+links+spacer(right))
         print(f'{group[0][0]:12s}: {left} + {used} + {right} = {col}px')
-    headings=picture('headings','Cellular Morphology | Pathological Intelligence | Omics Analysis | Knowledge Sharing')
+    headings=picture('headings','Cellular Morphology | Digital Pathology | Multiomics Analysis | Literature Library')
     block=f'<p align="center">\n  {headings}<br>\n  {"".join(rows)}\n</p>'
     readme=ROOT/'README.md'
     # Keep the original (currently commented out) personal introduction unchanged.
     intro=readme.read_text().split('<!-- Borderless research navigation.',1)[0].strip()
-    comment=f'<!-- Borderless research navigation. Width: {width}px ({col}px per column).\n     To change width: python3 update_layout.py 736 (replace 736 with your desired width).\n     Keep the link row on one source line to avoid extra whitespace. -->'
+    comment=f'<!-- Borderless research navigation. Width: {width}px ({col}px per column).\n     To change width: python3 update_layout.py 800 (replace 800 with your desired width).\n     Keep the link row on one source line to avoid extra whitespace. -->'
     readme.write_text((intro+'\n\n' if intro else '')+comment+'\n'+block+'\n')
     preview='''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ye Zhang · README preview</title>
@@ -73,5 +76,5 @@ body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 -apple-system,B
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('width',type=int,nargs='?',default=736)
+    parser.add_argument('width',type=int,nargs='?',default=800)
     generate(parser.parse_args().width)
