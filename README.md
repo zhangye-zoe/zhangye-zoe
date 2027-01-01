@@ -3,6 +3,14 @@
   <p>Postdoctoral Fellow · The Chinese University of Hong Kong</p>
 </div> -->
 
+<!-- New Year Doodle: remove this block after the holiday. -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/seasonal/new-year-2027-dark.svg">
+    <img src="./assets/seasonal/new-year-2027-light.svg" width="800" alt="Happy New Year 2027!">
+  </picture>
+</p>
+
 <!-- Borderless research navigation. Width: 800px (200px per column).
      To change width: python3 update_layout.py 800 (replace 800 with your desired width).
      Keep the link row on one source line to avoid extra whitespace. -->

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="112" viewBox="0 0 800 112" role="img" aria-labelledby="title desc">
+<title id="title">Happy New Year 2027!</title>
+<desc id="desc">Playful four-color 2027 lettering with a party hat, tiny fireworks and confetti.</desc>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+.spark,.burst { transform-box: fill-box; transform-origin: center; animation: shimmer 2.8s ease-in-out 3; }
+.s1 { animation-delay: .45s; } .s2 { animation-delay: .9s; } .late { animation-delay: .7s; }
+@keyframes shimmer { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .55; transform: scale(.78); } }
+}
+</style>
+<g stroke="#e0e9f0" stroke-width="1" stroke-linecap="round"><path d="M76 102H270M530 102H724"/></g>
+<g transform="translate(160 34)" fill="none" stroke="#3976c6" stroke-linecap="round" stroke-width="1.8"><g class="burst "><path transform="rotate(0)" d="M0 -9V-17"/><path transform="rotate(45)" d="M0 -9V-17"/><path transform="rotate(90)" d="M0 -9V-17"/><path transform="rotate(135)" d="M0 -9V-17"/><path transform="rotate(180)" d="M0 -9V-17"/><path transform="rotate(225)" d="M0 -9V-17"/><path transform="rotate(270)" d="M0 -9V-17"/><path transform="rotate(315)" d="M0 -9V-17"/><circle r="2" fill="#3976c6" stroke="none"/></g></g><g transform="translate(640 31)" fill="none" stroke="#d65d63" stroke-linecap="round" stroke-width="1.8"><g class="burst late"><path transform="rotate(0)" d="M0 -9V-17"/><path transform="rotate(45)" d="M0 -9V-17"/><path transform="rotate(90)" d="M0 -9V-17"/><path transform="rotate(135)" d="M0 -9V-17"/><path transform="rotate(180)" d="M0 -9V-17"/><path transform="rotate(225)" d="M0 -9V-17"/><path transform="rotate(270)" d="M0 -9V-17"/><path transform="rotate(315)" d="M0 -9V-17"/><circle r="2" fill="#d65d63" stroke="none"/></g></g>
+<g transform="translate(254 17)" fill="none" stroke="#368b69" stroke-linecap="round" stroke-width="1.8"><g class="burst late"><path transform="rotate(0)" d="M0 -9V-17"/><path transform="rotate(45)" d="M0 -9V-17"/><path transform="rotate(90)" d="M0 -9V-17"/><path transform="rotate(135)" d="M0 -9V-17"/><path transform="rotate(180)" d="M0 -9V-17"/><path transform="rotate(225)" d="M0 -9V-17"/><path transform="rotate(270)" d="M0 -9V-17"/><path transform="rotate(315)" d="M0 -9V-17"/><circle r="2" fill="#368b69" stroke="none"/></g></g><g transform="translate(549 17)" fill="none" stroke="#ba851f" stroke-linecap="round" stroke-width="1.8"><g class="burst "><path transform="rotate(0)" d="M0 -9V-17"/><path transform="rotate(45)" d="M0 -9V-17"/><path transform="rotate(90)" d="M0 -9V-17"/><path transform="rotate(135)" d="M0 -9V-17"/><path transform="rotate(180)" d="M0 -9V-17"/><path transform="rotate(225)" d="M0 -9V-17"/><path transform="rotate(270)" d="M0 -9V-17"/><path transform="rotate(315)" d="M0 -9V-17"/><circle r="2" fill="#ba851f" stroke="none"/></g></g>
+<g transform="translate(228 24)"><path class="spark s0" d="M0 -4 Q0 0 4 0 Q0 0 0 4 Q0 0 -4 0 Q0 0 0 -4Z" fill="#ba851f"/></g>
+<g transform="translate(251 76)"><path class="spark s1" d="M0 -3 Q0 0 3 0 Q0 0 0 3 Q0 0 -3 0 Q0 0 0 -3Z" fill="#3976c6"/></g>
+<g transform="translate(290 20)"><path class="spark s2" d="M0 -3 Q0 0 3 0 Q0 0 0 3 Q0 0 -3 0 Q0 0 0 -3Z" fill="#368b69"/></g>
+<g transform="translate(513 20)"><path class="spark s0" d="M0 -4 Q0 0 4 0 Q0 0 0 4 Q0 0 -4 0 Q0 0 0 -4Z" fill="#d65d63"/></g>
+<g transform="translate(548 76)"><path class="spark s1" d="M0 -3 Q0 0 3 0 Q0 0 0 3 Q0 0 -3 0 Q0 0 0 -3Z" fill="#ba851f"/></g>
+<g transform="translate(575 31)"><path class="spark s2" d="M0 -4 Q0 0 4 0 Q0 0 0 4 Q0 0 -4 0 Q0 0 0 -4Z" fill="#3976c6"/></g>
+<g transform="translate(186 58)"><path class="spark s0" d="M0 -3 Q0 0 3 0 Q0 0 0 3 Q0 0 -3 0 Q0 0 0 -3Z" fill="#368b69"/></g>
+<g transform="translate(610 60)"><path class="spark s1" d="M0 -3 Q0 0 3 0 Q0 0 0 3 Q0 0 -3 0 Q0 0 0 -3Z" fill="#d65d63"/></g>
+<g transform="translate(326 7)"><path class="spark s2" d="M0 -2 Q0 0 2 0 Q0 0 0 2 Q0 0 -2 0 Q0 0 0 -2Z" fill="#ba851f"/></g>
+<g transform="translate(480 7)"><path class="spark s0" d="M0 -2 Q0 0 2 0 Q0 0 0 2 Q0 0 -2 0 Q0 0 0 -2Z" fill="#368b69"/></g>
+<rect x="-1.5" y="-4" width="3" height="8" rx="1.4" fill="#d65d63" transform="translate(202 37) rotate(-26)"/>
+<rect x="-1.5" y="-4" width="3" height="8" rx="1.4" fill="#ba851f" transform="translate(264 46) rotate(38)"/>
+<rect x="-1.5" y="-4" width="3" height="8" rx="1.4" fill="#d65d63" transform="translate(279 88) rotate(-22)"/>
+<rect x="-1.5" y="-4" width="3" height="8" rx="1.4" fill="#368b69" transform="translate(535 43) rotate(-30)"/>
+<rect x="-1.5" y="-4" width="3" height="8" rx="1.4" fill="#3976c6" transform="translate(592 88) rotate(28)"/>
+<rect x="-1.5" y="-4" width="3" height="8" rx="1.4" fill="#ba851f" transform="translate(624 40) rotate(34)"/>
+<rect x="-1.5" y="-4" width="3" height="8" rx="1.4" fill="#368b69" transform="translate(220 88) rotate(25)"/>
+<rect x="-1.5" y="-4" width="3" height="8" rx="1.4" fill="#ba851f" transform="translate(569 9) rotate(-35)"/>
+<g font-family="Verdana, Arial, sans-serif" font-weight="700" font-size="60" text-anchor="middle">
+<text x="333" y="72" fill="#3976c6" transform="rotate(-7 333 54)">2</text>
+<text x="377" y="72" fill="#d65d63" transform="rotate(4 377 54)">0</text>
+<text x="423" y="72" fill="#ba851f" transform="rotate(-4 423 54)">2</text>
+<text x="468" y="72" fill="#368b69" transform="rotate(7 468 54)">7</text>
+</g>
+<g transform="translate(310 8) rotate(-19)" stroke-linejoin="round">
+<path d="M0 20L10 0L21 20Z" fill="#ba851f"/>
+<path d="M4 12L17 13M7 6L13 7" stroke="#d65d63" stroke-width="2.3"/>
+<path d="M-1 20H22" stroke="#d65d63" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="10" cy="0" r="3" fill="#d65d63"/>
+</g>
+<path d="M294 63q-13 -7 -10 -17q2 -5 6 -3" fill="none" stroke="#d65d63" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M506 61q13 -8 10 -17q-2 -5 -6 -3" fill="none" stroke="#3976c6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="400" y="101" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1.8" text-anchor="middle" fill="#405b72">HAPPY NEW YEAR!</text>
+</svg>
