@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="72" viewBox="0 0 800 72" role="img" aria-labelledby="title">
+  <title id="title">Happy New Year 2027!</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .spark { transform-box: fill-box; transform-origin: center; animation: twinkle 2.8s ease-in-out 3; }
+      .late { animation-delay: .6s; }
+      @keyframes twinkle { 0%,100% { opacity:1; transform:scale(1); } 50% { opacity:.45; transform:scale(.8); } }
+    }
+  </style>
+  <g transform="translate(257 26)"><g class="spark " fill="none" stroke="#8db9fa" stroke-width="1.8" stroke-linecap="round"><path d="M0 -7V-13" transform="rotate(0)"/><path d="M0 -7V-13" transform="rotate(60)"/><path d="M0 -7V-13" transform="rotate(120)"/><path d="M0 -7V-13" transform="rotate(180)"/><path d="M0 -7V-13" transform="rotate(240)"/><path d="M0 -7V-13" transform="rotate(300)"/><circle r="1.7" fill="#8db9fa" stroke="none"/></g></g><g transform="translate(544 25)"><g class="spark late" fill="none" stroke="#ff9896" stroke-width="1.8" stroke-linecap="round"><path d="M0 -7V-13" transform="rotate(0)"/><path d="M0 -7V-13" transform="rotate(60)"/><path d="M0 -7V-13" transform="rotate(120)"/><path d="M0 -7V-13" transform="rotate(180)"/><path d="M0 -7V-13" transform="rotate(240)"/><path d="M0 -7V-13" transform="rotate(300)"/><circle r="1.7" fill="#ff9896" stroke="none"/></g></g><g transform="translate(290 12)"><path class="spark late" fill="#f7d079" d="M0 -4Q0 0 4 0Q0 0 0 4Q0 0 -4 0Q0 0 0 -4Z"/></g><g transform="translate(311 46)"><path class="spark " fill="#ff9896" d="M0 -3Q0 0 3 0Q0 0 0 3Q0 0 -3 0Q0 0 0 -3Z"/></g><g transform="translate(502 12)"><path class="spark " fill="#85d6ab" d="M0 -4Q0 0 4 0Q0 0 0 4Q0 0 -4 0Q0 0 0 -4Z"/></g><g transform="translate(516 47)"><path class="spark late" fill="#8db9fa" d="M0 -3Q0 0 3 0Q0 0 0 3Q0 0 -3 0Q0 0 0 -3Z"/></g><g transform="translate(230 49)"><path class="spark " fill="#85d6ab" d="M0 -3Q0 0 3 0Q0 0 0 3Q0 0 -3 0Q0 0 0 -3Z"/></g><g transform="translate(570 49)"><path class="spark " fill="#f7d079" d="M0 -3Q0 0 3 0Q0 0 0 3Q0 0 -3 0Q0 0 0 -3Z"/></g><path d="M0 -3V3" transform="translate(280 40) rotate(-30)" stroke="#ff9896" stroke-width="2.5" stroke-linecap="round"/><path d="M0 -3V3" transform="translate(306 26) rotate(35)" stroke="#85d6ab" stroke-width="2.5" stroke-linecap="round"/><path d="M0 -3V3" transform="translate(492 35) rotate(-30)" stroke="#f7d079" stroke-width="2.5" stroke-linecap="round"/><path d="M0 -3V3" transform="translate(565 14) rotate(32)" stroke="#8db9fa" stroke-width="2.5" stroke-linecap="round"/><path d="M0 -3V3" transform="translate(238 12) rotate(35)" stroke="#ff9896" stroke-width="2.5" stroke-linecap="round"/>
+  
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7.5">
+      <path stroke="#8db9fa" transform="translate(342 13) rotate(-8 0 20)" d="M-12 7 C-10 -6 13 -7 13 5 C13 14 -4 23 -13 33 Q0 30 15 32"/>
+      <path stroke="#ff9896" transform="translate(381 12) rotate(7 0 20)" d="M0 -1 C-13 -1 -17 11 -15 22 C-13 37 0 39 10 29 C19 19 15 0 0 -1Z"/>
+      <path stroke="#f7d079" transform="translate(421 15) rotate(-5 0 20)" d="M-12 5 C-8 -6 14 -5 13 7 C12 16 -5 24 -13 33 Q1 31 15 31"/>
+      <path stroke="#85d6ab" transform="translate(461 12) rotate(8 0 20)" d="M-14 0 Q0 2 14 0 Q1 17 -5 34"/>
+    </g>
+  <g transform="translate(325 8) rotate(-19)">
+    <path d="M0 11L7 0L14 11Z" fill="#f7d079"/>
+    <path d="M3 6L11 7M0 11H14" stroke="#ff9896" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="7" cy="0" r="2" fill="#ff9896"/>
+  </g>
+  <text x="400" y="65" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5" text-anchor="middle" fill="#b5c7d8">HAPPY NEW YEAR!</text>
+</svg>
