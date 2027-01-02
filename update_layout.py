@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent
 NAV = ROOT / 'assets/research-nav'
 NS = '{http://www.w3.org/2000/svg}'
 GROUPS = [
-    [('FCIS','FCIS'), ('SEINE','SEINE'), ('DAWN','DAWN')],
+    [('FCIS','FCIS'), ('CellAnno','CellAnno')],
     [('PathMR','PathMR'), ('HistoTrace','HistoTrace')],
     [('ATLAS','ATLAS'), ('GLOAM','GLOAM')],
     [('Literature','Literature'), ('Archive','Archive')],
